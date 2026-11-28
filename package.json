@@ -1,5 +1,5 @@
 {
-  "name": "com.devDude.notifications",
+  "name": "com.devdude.notifications",
   "version": "1.0.0",
   "displayName": "Notifications",
   "description": "Profile-driven notification system: a prioritized one-at-a-time queue with display rules, handlers per profile type, toasts, scheduled (OS) notifications and a signal bus. No game-specific code.",
