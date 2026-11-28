@@ -1,4 +1,4 @@
-# Notifications (`com.termentica.notifications`)
+# Notifications (`com.devDude.notifications`)
 
 A profile-driven notification system for Unity, with no game-specific code.
 
@@ -14,7 +14,7 @@ A profile-driven notification system for Unity, with no game-specific code.
 Requires Unity 6 and [UniTask](https://github.com/Cysharp/UniTask) (2.5.10+). Then add the package by one of:
 
 - **Git URL:** `https://github.com/<org>/<repo>.git?path=<path to this folder>#<tag>`
-- **Embedded:** copy this folder to `Packages/com.termentica.notifications/`
+- **Embedded:** copy this folder to `Packages/com.devDude.notifications/`
 - **Local folder:** Package Manager > *Add package from disk* > this `package.json`
 
 ## Quick start
