@@ -46,14 +46,14 @@ Then add this package in one of these ways:
 
 | Way | How |
 |---|---|
-| **Git URL** | Package Manager > *+* > *Add package from git URL*: `https://github.com/<org>/<repo>.git?path=<path to this folder>#<tag>`. |
-| **Embedded copy** | Copy this folder to `<project>/Packages/com.devDude.notifications/`. |
+| **Git URL** | Package Manager > *+* > *Add package from git URL*: `https://github.com/salehb02/Notifications.git`. |
+| **Embedded copy** | Copy this folder to `<project>/Packages/com.devdude.notifications/`. |
 | **Local folder** | Package Manager > *+* > *Add package from disk* and pick this folder's `package.json`. |
 
 To run the package tests in a project, add the package to `testables` in `Packages/manifest.json`:
 
 ```json
-"testables": [ "com.devDude.notifications" ]
+"testables": [ "com.devdude.notifications" ]
 ```
 
 Everything is in the `Notifications` namespace and the `Notifications` assembly.
