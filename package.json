@@ -1,0 +1,21 @@
+{
+  "name": "com.devDude.notifications",
+  "version": "1.0.0",
+  "displayName": "Notifications",
+  "description": "Profile-driven notification system: a prioritized one-at-a-time queue with display rules, handlers per profile type, toasts, scheduled (OS) notifications and a signal bus. No game-specific code.",
+  "unity": "6000.0",
+  "documentationUrl": "Documentation~/Notifications.md",
+  "keywords": [
+    "notifications",
+    "queue",
+    "popup",
+    "toast",
+    "local notifications"
+  ],
+  "author": {
+    "name": "DevDude"
+  },
+  "dependencies": {
+    "com.cysharp.unitask": "2.5.10"
+  }
+}
