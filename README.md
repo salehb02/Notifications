@@ -13,7 +13,7 @@ A profile-driven notification system for Unity, with no game-specific code.
 
 Requires Unity 6 and [UniTask](https://github.com/Cysharp/UniTask) (2.5.10+). Then add the package by one of:
 
-- **Git URL:** `https://github.com/salehb02/Notifications`
+- **Git URL:** `https://github.com/salehb02/Notifications.git`
 - **Embedded:** copy this folder to `Packages/com.devDude.notifications/`
 - **Local folder:** Package Manager > *Add package from disk* > this `package.json`
 
